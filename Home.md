@@ -8,5 +8,8 @@ Desarrollar una solución de FabLab móvil para el FabLab Holobur basado en un r
 El objetivo de este desarrollo es el de definir una solución a nivel mecánico del diseño de Mobile FabLab basado en un FabLab sobre un remolque plataforma de 4-6 metros completamente carrozado (Remolque tipo "Caja Seca" o similar)
 
 ### MobileFabLab-EnergySolution
-El objetivo de este desarrollo es el de definir una solución energética para dotar de autosuficiencia al Mobile FabLab de manera ecológica (
+El objetivo de este desarrollo es el de definir una solución energética para dotar de autosuficiencia al Mobile FabLab de manera ecológica (e.g. Sistema de placas solares con baterías)
+
+### MobileFabLab-ConnectivitySolution
+El objetivo de este desarrollo consiste en definir una solución para la conectividad a internet del Mobile FabLab teniendo en cuenta su caracterísitca de movilidad e independizando la solución de la ubicación en la que se encuentre el Mobile FabLab
 
