@@ -11,5 +11,5 @@ El objetivo de este desarrollo es el de definir una solución a nivel mecánico 
 El objetivo de este desarrollo es el de definir una solución energética para dotar de autosuficiencia al Mobile FabLab de manera ecológica (e.g. Sistema de placas solares con baterías)
 
 ### MobileFabLab-ConnectivitySolution
-El objetivo de este desarrollo consiste en definir una solución para la conectividad a internet del Mobile FabLab teniendo en cuenta su caracterísitca de movilidad e independizando la solución de la ubicación en la que se encuentre el Mobile FabLab
+El objetivo de este desarrollo consiste en definir una solución para la conectividad a internet del Mobile FabLab teniendo en cuenta su caracterísitca de movilidad e independizando la solución de la ubicación en la que se encuentre el Mobile FabLab así como de definir la solución a nivel de conectividad local de los distintos dispositivos que se encuentren dentro del Mobile FabLab
 
