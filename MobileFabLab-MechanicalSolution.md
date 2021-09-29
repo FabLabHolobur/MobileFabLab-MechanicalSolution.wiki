@@ -1,1 +1,1 @@
-e
+El objetivo de este desarrollo es el de definir una solución a nivel mecánico del diseño de Mobile FabLab basado en un FabLab sobre un remolque plataforma de 4-6 metros completamente carrozado (Remolque tipo "Caja Seca" o similar)
