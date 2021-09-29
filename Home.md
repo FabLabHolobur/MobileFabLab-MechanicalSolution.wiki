@@ -1,4 +1,4 @@
-# MobileFabLab-MechanicalSolution
+
 ## OBJETIVO
 Desarrollar una solución de FabLab móvil para el FabLab Holobur basado en un remolque autosuficiente con las mismas capacidades que un FabLab local
 ![](https://fabfoundation.fablabbcn.org/wp-content/uploads/2018/02/dbwUJL.png)
